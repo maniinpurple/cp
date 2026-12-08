@@ -1,0 +1,1 @@
+{"name":"Local: expression","url":"/Users/maninpurple/Documents/workspaces/dsa/dp/knapsack/expression.cpp","tests":[{"id":1792812163333,"input":"4 2\n1 2 3 4","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/maninpurple/Documents/workspaces/dsa/dp/knapsack/expression.cpp","group":"local","local":true}

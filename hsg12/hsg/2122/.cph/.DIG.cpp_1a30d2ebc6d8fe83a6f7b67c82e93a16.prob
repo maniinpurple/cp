@@ -1,0 +1,1 @@
+{"name":"Local: DIG","url":"/Users/maninpurple/Documents/workspaces/hsg12/hsg12-2122/DIG.cpp","tests":[{"id":1793087824515,"input":"3\n2 5\n8 15\n2005 2022","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/maninpurple/Documents/workspaces/hsg12/hsg12-2122/DIG.cpp","group":"local","local":true}

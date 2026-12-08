@@ -1,0 +1,1 @@
+{"name":"Local: maxnum","url":"/Users/maninpurple/Documents/workspaces/hsg12/prehsg12-19/11/2026/maxnum.cpp","tests":[{"id":1795078312596,"input":"9 3\n331366733\n","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/maninpurple/Documents/workspaces/hsg12/prehsg12-19/11/2026/maxnum.cpp","group":"local","local":true}

@@ -1,0 +1,1 @@
+{"name":"Local: CRARR","url":"/Users/maninpurple/Documents/workspaces/dsa/dfs/CRARR.cpp","tests":[{"id":1793710814913,"input":"3\n14\n1 1 2 2 3 2 3 6 6 6 7 4 7","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/maninpurple/Documents/workspaces/dsa/dfs/CRARR.cpp","group":"local","local":true}

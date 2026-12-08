@@ -1,0 +1,111 @@
+// HÀM ĐẾM ƯỚC
+void sieve_cnt() {
+    for (int i = 1; i < N; ++i) {
+        for (int j = i; j < N; j += i) {
+            cnt[j]++;
+        }
+    }
+    for (int i = 1; i < N; ++i) {
+        pre[i] = pre[i - 1] + cnt[i];
+    }
+}
+
+
+// HÀM KIỂM TRA SNT
+bool isPrime(long long n) {
+    if (n < 2) return false;
+    for (long long i = 2; i * i <= n; ++i) {
+        if (n % i == 0) return false;
+    }
+    return true;
+}
+
+
+// HÀM SÀNG KIỂM TRA SNT
+
+
+// HÀM PTSTNT (Dành cho N <= 10e12 và Q ít truy vấn) || TIỀN XỬ LÍ: KHÔNG || MỖI LẦN PHÂN TÍCH: O(sqrt(M))
+vector<long long> factorize_large(long long n) {
+    vector<long long> res;
+    for (long long i = 2; i * i <= n; ++i) {
+        while (n % i == 0) {
+            res.push_back(i);
+            n /= i;
+        }
+    }
+    if (n > 1) res.push_back(n);
+    return res;
+}
+
+
+
+// HÀM PTSTNT (Dành cho nhiều truy vấn nhưng N <= 10e7) TIỀN XỬ LÍ: O(MloglogM) || MỖI LẦN PHÂN TÍCH: O(log(M))
+
+void sieve() {
+    for (int i = 1; i < MAXN; i++) spf[i] = i;
+    for (int i = 2; i * i < MAXN; i++) {
+        if (spf[i] == i) {
+            for (int j = i * i; j < MAXN; j += i) {
+                if (spf[j] == j) spf[j] = i;
+            }
+        }
+    }
+}
+
+vector<int> factorize_fast(int n) {
+    vector<int> res;
+    while (n != 1) {
+        res.push_back(spf[n]);
+        n /= spf[n];
+    }
+    return res;
+}
+
+
+// SINH TEST
+#include <bits/stdc++.h>
+#define int long long
+#define name "a"
+using namespace std;
+
+const int TEST = 100;
+
+mt19937_64 rd(chrono::steady_clock::now().time_since_epoch().count());
+
+int Rand(int l, int r) {
+    return uniform_int_distribution<int>(l, r)(rd);
+}
+
+void gen() {
+    ofstream inp(name".inp");
+
+    int n = Rand(1, 20);
+    inp << n << '\n';
+
+    for (int i = 1; i <= n; ++i) {
+        inp << Rand(1, 100) << ' ';
+    }
+
+    inp.close();
+}
+
+signed main() {
+    for (int t = 1; t <= TEST; ++t) {
+        gen();
+
+        if (system(name".exe") != 0 ||
+            system(name"_trau.exe") != 0) {
+            cout << "RUNTIME ERROR\n";
+            return 0;
+        }
+
+        if (system("fc /w " name".out " name".ans > nul") != 0) {
+            cout << "TEST " << t << ": WRONG ANSWER\n";
+            return 0;
+        }
+
+        cout << "TEST " << t << ": ACCEPTED\n";
+    }
+
+    return 0;
+}
